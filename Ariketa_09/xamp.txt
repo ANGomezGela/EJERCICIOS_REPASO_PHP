@@ -1,0 +1,7 @@
+Conectarse:  mysql -u root -p
+Ver las bases: SHOW DATABASES;
+Crear bases: CREATE DATABASE mi_base;
+Borrar bases: DROP DATABASE mi_base;
+Seleccionar base: USE mi_base;
+Ver tablas: SHOW TABLES;
+Ver estructura de tabla: DESCRIBE nombre_tabla;
